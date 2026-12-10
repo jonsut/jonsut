@@ -7,7 +7,7 @@ Most recently at Amazon, building applied-AI and real-time products from prototy
 More at [jonsut.co.uk](https://jonsut.co.uk) · [LinkedIn](https://www.linkedin.com/in/jon-sutton-b11251147)
 
 <!-- TODAY:START -->
-<img src="cover.svg" alt="Yesterday in London it was 9.2°C, which is 1.3 degrees above average. That is 4.6 degrees cooler than the same date last year." width="900">
+<img src="cover.svg" alt="Yesterday in London it was 11.4°C, which is 3.9 degrees above average. That is 3.0 degrees cooler than the same date last year." width="900">
 <!-- TODAY:END -->
 
 <br><br><br>
