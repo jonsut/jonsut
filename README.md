@@ -7,7 +7,7 @@ Most recently at Amazon, building applied-AI and real-time products from prototy
 More at [jonsut.co.uk](https://jonsut.co.uk) · [LinkedIn](https://www.linkedin.com/in/jon-sutton-b11251147)
 
 <!-- TODAY:START -->
-<img src="cover.svg" alt="Yesterday in London it was 6.7°C, which is 0.1 degrees above average. It was the warmest 31st of December in 2 years." width="900">
+<img src="cover.svg" alt="Yesterday in London it was 3.9°C, which is 2.6 degrees below average. It was the coldest 1st of January in 17 years." width="900">
 <!-- TODAY:END -->
 
 <br><br><br>
